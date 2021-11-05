@@ -121,3 +121,25 @@
 |  @byhhh2   |  [<img src="https://s18955.pcdn.co/wp-content/uploads/2018/02/github.png" width="19" />](https://github.com/byhhh2)   | rlaalsdl111@gmail.com |
 | @sally2596 | [<img src="https://s18955.pcdn.co/wp-content/uploads/2018/02/github.png" width="19" />](https://github.com/sally2596) |  sally2596@gmail.com  |
 |  @kxxxda   |  [<img src="https://s18955.pcdn.co/wp-content/uploads/2018/02/github.png" width="19" />](https://github.com/kxxxda)   |   rpekgus@gmail.com   |
+
+<br>
+
+---
+
+<br>
+
+### 07 라이선스
+
+<br>
+
+- 모아영에 사용된 오픈소스, 라이브러리 등의 라이선스를 확인할 수 있습니다.
+
+<br>
+
+| Moayoung | <a href="https://github.com/daaaayeah/oss-moayoung/blob/main/LICENSE">Apache-2.0</a> |
+| :------: | :----------------------------------------------------------------------------------: |
+
+<br>
+
+<a href="">자세히 보기</a>
+
