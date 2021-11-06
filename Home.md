@@ -13,6 +13,10 @@
 
 <br>
 
+[홈페이지 바로가기](https://moayoung-call.web.app/) | [개발 로드맵](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/e493c21e-65c5-4dd6-8e9c-6ffafe1e26b4/%EA%B0%9C%EB%B0%9C_%EA%B3%84%ED%9A%8D.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211106%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211106T173102Z&X-Amz-Expires=86400&X-Amz-Signature=49708d7dee2ea659a9a4248b6a313d3a208f9b2073faa45d80807a0e55776e48&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25EA%25B0%259C%25EB%25B0%259C%2520%25EA%25B3%2584%25ED%259A%258D.pdf%22) | [시스템 구성도](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/277c109d-7a2f-4c01-b488-30aff2a5400f/%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B5%AC%EC%84%B1%EB%8F%84.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211106%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211106T173542Z&X-Amz-Expires=86400&X-Amz-Signature=0573287076d05bbbf4b699ff1d30bcc7188b79d71902e43d642f014b561bcf97&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22%25EC%258B%259C%25EC%258A%25A4%25ED%2585%259C%25EA%25B5%25AC%25EC%2584%25B1%25EB%258F%2584.png%22)
+
+<br>
+
 ---
 
 <br>
@@ -142,4 +146,3 @@
 <br>
 
 <a href="https://github.com/daaaayeah/oss-moayoung/wiki/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-%7C-%EC%9E%90%EC%84%B8%ED%9E%88-%EB%B3%B4%EA%B8%B0">자세히 보기</a>
-
