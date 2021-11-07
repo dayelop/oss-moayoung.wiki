@@ -106,8 +106,7 @@
 
 <br>
 
-- <a href="">contributing</a>
-- <a href="">commit/pr rule</a>
+[Contributing !](https://github.com/daaaayeah/oss-moayoung/blob/main/CONTRIBUTING.md)
 
 <br>
 
